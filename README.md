@@ -22,11 +22,62 @@ Use CSS to create an attractive webpage and properly align the Canvas.
 Validate the HTML and CSS code and execute the web application in Localhost.
 
 ## PROGRAM
+```
+smiley.html
 
+<html>
+<head>
+    <title>HTML5 Canvas</title>
+    <script src="smile.js"></script>
+</head>
+<body style="background-color: white">
+    <canvas id="MyCanvas" width="800" height="600" style="border: 3px solid black;">
+    </canvas>
+    <script src="smile.js"></script>
+</body>
+</html>
 
+smile.js
 
+var area = document.getElementById("MyCanvas");
+var brush = area.getContext("2d");
+brush.beginPath();
+brush.arc(430, 247, 196, 0, 2 * Math.PI);
+brush.fillStyle = "yellow";
+brush.fill();
+brush.strokeStyle = "black";
+brush.stroke();
+brush.beginPath();
+brush.arc(360, 205, 27, 0, 2 * Math.PI);
+brush.fillStyle = "white";
+brush.fill();
+brush.strokeStyle = "black";
+brush.stroke();
+brush.beginPath();
+brush.arc(500, 205, 27, 0, 2 * Math.PI);
+brush.fillStyle = "white";
+brush.fill();
+brush.strokeStyle = "black";
+brush.stroke();
+brush.beginPath();
+brush.arc(360, 205, 12, 0, 2 * Math.PI);
+brush.fillStyle = "black";
+brush.fill();
+brush.beginPath();
+brush.arc(500, 205, 12, 0, 2 * Math.PI);
+brush.fillStyle = "black";
+brush.fill();
+brush.beginPath();
+brush.arc(430, 280, 120, 0.47, 2.67);
+brush.strokeStyle = "darkred";
+brush.lineWidth = 12;
+brush.lineCap = "round";
+brush.stroke();
+brush.fillStyle = "blue";
+brush.fillText("Sheik Mohaideen (26018610)", 250, 530);
+```
 ## OUTPUT
-
+![alt text](image.png)
 
 
 ## RESULT
